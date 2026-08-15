@@ -1,14 +1,16 @@
-### Hi 👋
+# Shakil Ahmmed — Portfolio & Journey
 
-I am a fullstack Web and Mobile Application Developer, specializing in **React** and **React Native**, along with NEXT, Gatsby, and **MUI**. I prefer Laravel, CodeIgniter, Express, or Flask for the backend and MySQL, OracleDB, or Mongo for the database.
+> Full-Stack, AI & Mobile Engineer  
+> 🌐 [shakil.info](https://shakil.info) · ✉️ [hi@shakil.info](mailto:hi@shakil.info) · 💼 [LinkedIn](https://linkedin.com/in/sXakil) · 🐙 [GitHub](https://github.com/sXakil)
 
-My top projects include—
+An interactive, cinematic portfolio and developer journey showcasing projects, milestones, and evolution across Full-Stack Web, Mobile Apps, Enterprise Systems, and Modern AI Engineering.
 
-- Product designer applications
-- NFT showcasing websites
-- CRMs
-- Strategic Applications
-- Single-purpose applications/tools
-- High-end third-party API integration
+---
 
-Feel free to say <hi@shakil.info> for any inquiries.
+## 📬 Connect
+
+- **Website**: [shakil.info](https://shakil.info)
+- **Email**: [hi@shakil.info](mailto:hi@shakil.info)
+- **LinkedIn**: [linkedin.com/in/sXakil](https://linkedin.com/in/sXakil)
+- **WhatsApp**: [+8801861590250](https://wa.me/+8801861590250)
+- **CV / Resume**: [View Resume](https://shakil.info/Shakil-CV.pdf)
