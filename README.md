@@ -1,8 +1,6 @@
 # Shakil Ahmmed — Portfolio & Journey
 
-> Full-Stack, AI & Mobile Engineer  
-> 🌐 [shakil.info](https://shakil.info) · ✉️ [hi@shakil.info](mailto:hi@shakil.info) · 💼 [LinkedIn](https://linkedin.com/in/sXakil) · 🐙 [GitHub](https://github.com/sXakil)
-
+> Full-Stack, Web, Mobile, and AI Engineer  
 
 ---
 
