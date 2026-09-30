@@ -2,8 +2,6 @@
 
 > Full-Stack, Web, Mobile, and AI Engineer  
 
----
-
 ## 📬 Connect
 
 - **Website**: [shakil.info](https://shakil.info)
