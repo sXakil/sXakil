@@ -3,7 +3,6 @@
 > Full-Stack, AI & Mobile Engineer  
 > 🌐 [shakil.info](https://shakil.info) · ✉️ [hi@shakil.info](mailto:hi@shakil.info) · 💼 [LinkedIn](https://linkedin.com/in/sXakil) · 🐙 [GitHub](https://github.com/sXakil)
 
-An interactive, cinematic portfolio and developer journey showcasing projects, milestones, and evolution across Full-Stack Web, Mobile Apps, Enterprise Systems, and Modern AI Engineering.
 
 ---
 
