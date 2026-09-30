@@ -1,4 +1,4 @@
-# Shakil Ahmmed — Portfolio & Journey
+# Shakil Ahmmed
 
 > Full-Stack, Web, Mobile, and AI Engineer  
 
